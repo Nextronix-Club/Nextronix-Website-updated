@@ -1,7 +1,6 @@
 import mentor1 from "@assets/mentor1.jpg";
 import mentor2 from "@assets/mentor2.jpg";
 import leader1 from "@assets/leader-1.jpg";
-import leader2 from "@assets/leader-2.jpg";
 import pr1 from "@assets/pr-1.jpg"
 import pr3 from "@assets/pr-3.jpg"
 import pr5 from "@assets/pr-5.jpg"
@@ -10,9 +9,7 @@ import pr9 from "@assets/pr-9.jpg"
 import pr10 from "@assets/pr-10.jpg"
 import tech1 from "@assets/tech-1.jpeg"
 import tech2 from "@assets/tech-2.png"
-import tech3 from "@assets/tech-3.jpg"
 import tech4 from "@assets/tech-4.jpg"
-import tech5 from "@assets/tech-5.jpg"
 import tech6 from "@assets/tech-6.jpg"
 import tech7 from "@assets/tech-7.jpg";
 
@@ -52,12 +49,12 @@ export const teamData = {
     },
     {
       id: "leader-2",
-      name: "Hridyesh Kumar Prajapati",
+      name: "Aman Sonwani",
       position: "Vice President - Design and Technical",
-      email: "hkumar0951@gmail.com",
-      image: leader2,
-      linkedin: "https://www.linkedin.com/in/hridyesh-kumar-10a52028a/",
-      github: "https://github.com/HridyeshKumar/",
+      email: "linuxtex999@gmail.com",
+      image: tech6,
+      linkedin: "https://www.linkedin.com/in/aman-sonwani-a95b0a326",
+      github: "https://github.com/CyberMatic-AmAn/",
     },
     {
       id: "leader-3",
@@ -128,15 +125,6 @@ export const teamData = {
       github: "https://github.com/",
     },
     {
-      id: "tech-6",
-      name: "Aman Sonwani",
-      position: "Technical Team Member",
-      email: "exehyper999@gmail.com",
-      image: tech6,
-      linkedin: "https://www.linkedin.com/in/aman-sonwani-a95b0a326",
-      github: "https://github.com/CyberMatic-AmAn",
-    },
-    {
       id: "tech-2",
       name: "Rohit Kumar",
       position: "Technical Team Member",
@@ -146,15 +134,6 @@ export const teamData = {
       github: "https://github.com/Rohitkumar2705",
     },
     {
-      id: "tech-3",
-      name: "Vaibhav Agrawal",
-      position: "Technical Team Member",
-      email: "vaibhavagrawal562@gmail.com",
-      image: tech3,
-      linkedin: "https://www.linkedin.com/in/vaibhav-agrawal-919722324",
-      github: "https://github.com/competitive-programmer04",
-    },
-    {
       id: "tech-4",
       name: "Abhishek Anand",
       position: "Technical Team Member",
@@ -162,15 +141,6 @@ export const teamData = {
       image: tech4,
       linkedin: "https://www.linkedin.com/in/abhishek-anand-a97b05326",
       github: "https://github.com/Abhishek2k24",
-    },
-    {
-      id: "tech-5",
-      name: "Aman kumar",
-      position: "Technical Team Member",
-      email: "amankumaramankumar6969@gmail.com",
-      image: tech5,
-      linkedin: "https://www.linkedin.com/in/aman-kumar-24a968291",
-      github: "https://github.com/",
     },
     {
       id: "tech-7",
